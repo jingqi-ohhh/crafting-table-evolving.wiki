@@ -40,11 +40,12 @@ Crafting Table Evolving（工作台进化）
 ## 便携工作台
 
 无序合成：**任意一种工作台 ×1 + 收纳袋 ×1 → 便携工作台 ×1**
+
 <img width="248" height="124" alt="b905da5e8e2f734df0ccd173f0b7386" src="https://github.com/user-attachments/assets/b2bc135c-af50-4a94-b919-5bf310667c19" />
 
 “任意一种工作台”包括原版工作台和本模组新增的 10 种木头工作台。
 
-> Minecraft 1.20.1 原版没有收纳袋配方，需要安装 [Bundle Recipe](https://modrinth.com/mod/bundle-recipe) 之类的模组，或使用命令 `/give @s minecraft:bundle` 获取收纳袋。
+> Minecraft 1.21.2 之前原版没有收纳袋配方，需要安装 [Bundle Recipe](https://modrinth.com/mod/bundle-recipe) 之类的模组，或使用命令 `/give @s minecraft:bundle` 获取收纳袋。
 
 ---
 
