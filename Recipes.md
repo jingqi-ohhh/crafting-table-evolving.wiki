@@ -6,6 +6,8 @@ Crafting Table Evolving（工作台进化）
 
 无序合成：**原版工作台 ×1 + 对应木板 ×1 → 对应木头工作台 ×1**
 
+<img width="246" height="123" alt="47c340a3ae0dd87cc1621d2317654aa" src="https://github.com/user-attachments/assets/8c46739a-bdb2-413a-832b-80d7419a27b5" />
+
 | 木板 | 产物 |
 | --- | --- |
 | 云杉木板 | 云杉木工作台 |
@@ -18,28 +20,27 @@ Crafting Table Evolving（工作台进化）
 | 竹板 | 竹工作台 |
 | 绯红木板 | 绯红木工作台 |
 | 诡异木板 | 诡异木工作台 |
-
+示意：
 橡木直接使用原版工作台，不需要额外合成。
 
 ## 壁挂工作台
 
 有序合成：
 
-```text
-台阶    台阶    台阶
-铁链    空      铁链
-工作台  工作台  工作台
-```
-
 - **台阶**：任意木质台阶
 - **铁链**：原版铁链
 - **工作台**：底层 3 个必须是同一种工作台
+
+<img width="246" height="120" alt="118339022bff18e12eb18f55838bd55" src="https://github.com/user-attachments/assets/19eda8e9-414d-4d52-9115-4ac4ed162d5b" />
+
+
 
 橡木版本使用 3 个原版工作台；其他木头使用 3 个对应的模组工作台。
 
 ## 便携工作台
 
 无序合成：**任意一种工作台 ×1 + 收纳袋 ×1 → 便携工作台 ×1**
+<img width="248" height="124" alt="b905da5e8e2f734df0ccd173f0b7386" src="https://github.com/user-attachments/assets/b2bc135c-af50-4a94-b919-5bf310667c19" />
 
 “任意一种工作台”包括原版工作台和本模组新增的 10 种木头工作台。
 
